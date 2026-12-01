@@ -34,7 +34,7 @@ jobs:
         with:
           persist-credentials: false
           ref: ${{ inputs.run_smoke == true && github.sha || github.event.pull_request.head.sha || github.sha }}
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
       - uses: ./.github/actions/setup
